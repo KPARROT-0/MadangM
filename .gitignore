@@ -1,0 +1,22 @@
+# Node modules
+**/node_modules/
+
+# Environment variables (Sensitive Data)
+**/.env
+**/.env.*
+
+# Local/temporary files and logs
+**/*.log
+**/tmp/
+**/uploads/
+
+# Build and IDE files
+.vscode/
+.cursor/
+**/.expo/
+**/dist/
+**/build/
+
+# OS files
+.DS_Store
+Thumbs.db

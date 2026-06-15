@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "273448273158",
+    "project_id": "madangm",
+    "storage_bucket": "madangm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273448273158:android:b386c46bb9aae591534a87",
+        "android_client_info": {
+          "package_name": "com.mobileapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "273448273158-9qbkih39h0o2ctq8vne23n4d00ltr4ch.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mobileapp",
+            "certificate_hash": "4c739775cf82a88e550d426852bd7038cba674b6"
+          }
+        },
+        {
+          "client_id": "273448273158-0d618m71i2t1683a9p88vn9vgqj2p7mb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTiqvnDIZrrdZC2Fl_OXhmq8WFeN4SLG4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "273448273158-0d618m71i2t1683a9p88vn9vgqj2p7mb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
